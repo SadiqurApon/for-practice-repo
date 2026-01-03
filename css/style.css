@@ -1,0 +1,29 @@
+h2 {
+    font-size: 30px;
+    text-decoration: underline;
+}
+/* .second{
+    display: none;
+    visibility: hidden;
+} */
+
+.blog{
+    margin: 40px;
+    border: 10px solid turquoise;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px ;
+}
+.bg-img-set{
+    text-align: center;
+    color: darkkhaki;
+    height: 300px;
+    /* background-image: url('Red\ Car.avif'); */
+    background-image: url('../peter-broomfield-m3m-lnR90uM-unsplash.jpg');
+    /* background-repeat: no-repeat; */
+    background-repeat: repeat-x;
+    /* background-size: contain; */
+    background-size: 200px;
+    /* background-size: cover; */
+
+
+}
